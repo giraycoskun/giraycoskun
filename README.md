@@ -1,85 +1,46 @@
 # Giray Coskun
 
-I build backend systems and deploy them on AWS and Linux. My focus is **forward deployed engineering** and **applied AI**. I’ve worked with AI agents, large language models (LLMs) and retrieval-augmented generation (RAG) in university and independent projects.
+**Software engineer in Munich · Backend systems, applied AI and cloud infrastructure**
 
-At RedRose Technology, I managed AWS deployments for ERP services used by 200+ NGOs. At Skyloop, I built infrastructure for client migrations. My research includes combinatorial software testing and [adaptation of neural networks for brain–computer interfaces](https://doi.org/10.1109/SIU55565.2022.9864700).
+[Portfolio](https://giraycoskun.com/) · [Home lab](https://vps.giraycoskun.dev/) · [CV](https://cv.giraycoskun.dev/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/giraycoskun/) · [Email](mailto:giraycoskun.dev@gmail.com)
 
-## Selected engineering work
+I build tools for problems I run into at home and at work. When I lose track of which machine runs a service, I can find it on a map I built. When I need to manage a download away from my desk, I use an app I wrote for my phone.
 
-- **Audio guides** — I built a tool that generates audio guides for museum visits and city tours.
-- **Fable** — I designed a German reading tool that pairs stories with comprehension questions for A1–B1 learners. The design includes versioned prompts, structured outputs and reading-level checks.
+## Recent builds
 
-- [Self-hosted AI](https://github.com/giraycoskun/server.giraycoskun.dev) — My dashboard includes Ollama for local model inference and Open WebUI for chat.
-- [Automated Reasoning](https://github.com/giraycoskun/automated-reasoning) — A FastAPI gateway queues solver jobs through RabbitMQ. Python workers process jobs and clients can subscribe to updates.
-- [Webhook Server](https://github.com/giraycoskun/webhook-server) — A Flask deployment service that verifies GitHub signatures and prevents overlapping deployments for the same project.
-- [Lighthouse](https://github.com/giraycoskun/lighthouse) — A Go API and React dashboard for monitoring Docker and systemd services with HTTP checks and SQLite.
-- [Heybe](https://github.com/giraycoskun/Heybe) — A Python CLI for repeatable tasks with dry runs, bounded concurrency and JSON output.
+| | Project | How it works |
+| :---: | :--- | :--- |
+| [<img src="icons/projects/hubblarr.png" width="48" alt="Hubblarr">](https://github.com/giraycoskun/hubblarr) | **[Hubblarr](https://github.com/giraycoskun/hubblarr)** | I manage media libraries and download queues from an iPhone or browser. A shared gateway keeps service credentials off both clients and gives each household member access to specific services. |
+| [<img src="icons/projects/tally.png" width="48" alt="Tally">](https://github.com/giraycoskun/Tally) | **[Tally](https://github.com/giraycoskun/Tally)** | A habit tracker that works offline. The SwiftUI app and React web app share a data model and JSON export format, so I can move my history between devices. |
+| [<img src="icons/projects/heybe.png" width="48" alt="Heybe">](https://github.com/giraycoskun/Heybe) | **[Heybe](https://github.com/giraycoskun/Heybe)** | A Python CLI for file inspection, media processing and scheduled jobs. Dry runs let me check a batch before it starts, and JSON output makes it easy to build scripts around it. [Quick start](https://giraycoskun.github.io/Heybe/getting-started/) |
 
-I studied Computer Science and Engineering and Economics at Sabancı University, with a minor in Mathematics. Outside engineering, I enjoy scuba diving and trekking.
+## Inside my home lab
 
-[Portfolio](https://giraycoskun.com/) · [LinkedIn](https://www.linkedin.com/in/giraycoskun/)
+The [live dashboard](https://vps.giraycoskun.dev/) maps services to the machines that run them. I built the [TypeScript dashboard](https://github.com/giraycoskun/server.giraycoskun.dev) so I could move a service, change its links and update open tabs without rebuilding the site.
 
-## My Skills
+- **Deployments** · [Webhook Server](https://github.com/giraycoskun/webhook-server) checks GitHub signatures and runs deployment scripts in the background. A per-project lock keeps two releases from running at once.
+- **Monitoring** · [Lighthouse](https://github.com/giraycoskun/lighthouse) checks Docker and systemd applications from internal and external addresses. A Go API stores application details in SQLite and reports reachability to a React dashboard.
+- **Local AI** · I run language models with Ollama and use Open WebUI to interact with them.
 
-![My Skills](https://skillicons.dev/icons?i=python,java)
+## Applied AI and automated reasoning
 
-![My Skills](https://skillicons.dev/icons?i=flask,fastapi,spring)
+I’ve worked with AI agents and retrieval-augmented generation (RAG) in university and independent projects. I built a tool that generates audio guides for museum visits and city walks. For **Fable**, I designed a German reading experience that pairs stories with comprehension questions and checks whether the text matches the learner’s level.
 
-![My Skills](https://skillicons.dev/icons?i=git,docker,aws,linux)
+I also built an [Automated Reasoning API](https://github.com/giraycoskun/automated-reasoning) for constraint problems such as Sudoku. A FastAPI gateway queues jobs in RabbitMQ, Python workers run solvers in parallel, and clients subscribe to progress updates through server-sent events. [Documentation](https://giraycoskun.github.io/automated-reasoning/)
 
-## My Contact
+## Industry and research
 
-<div align="center">
-  <a href="mailto:giraycoskun.dev@gmail.com">
-  <img src="./icons/gmail-2.png" width="50" />
-  </a>
-  <a href="https://www.linkedin.com/in/giraycoskun/">
-  <img src="./icons/linkedin.png" width="50" />
-  </a>
-  <a href="https://twitter.com/coskun_giray">
-  <img src="./icons/twitter.png" width="50" />
-  </a>
-  <a href="https://open.spotify.com/user/11151152114?si=_VZRftzkSj6_LeGUbOmQMQ">
-  <img src="./icons/spotify.png" width="50" />
-  </a>
-</div>
+At **RedRose Technology**, I managed AWS deployments for ERP software used by 200+ NGOs. At **Skyloop**, I provisioned infrastructure for client migrations with Terraform. At **Migros E-commerce**, I built backend services in Java and Spring. That mix of client work and production engineering is what draws me to **forward deployed engineering**.
 
-## Projects
+At Sabancı University, I studied computer science and engineering, double-majored in economics and minored in mathematics. In the Cognitive Robotics Lab, I worked with Answer Set Programming. My graduate coursework at the Technical University of Munich included deep learning, knowledge representation and logic.
 
-### Research Projects
+<details>
+<summary><strong>Selected publications</strong> · Software testing and neural networks</summary>
 
-I worked with Answer Set Programming (ASP) at Sabancı University’s Cognitive Robotics Lab. My graduate coursework included deep learning, knowledge representation and logic.
+- [Using Unified Combinatorial Interaction Testing for MC/DC Coverage](https://doi.org/10.1109/ICSTW55395.2022.00023) · IEEE ICST Workshops, 2022 · First author
+- [CIT-daily: A Combinatorial Interaction Testing-Based Daily Build Process](https://doi.org/10.1016/j.jss.2022.111353) · Journal of Systems and Software, 2022
+- [Unsupervised Adaptation of DNN for Brain-Computer Interface Spellers](https://doi.org/10.1109/SIU55565.2022.9864700) · IEEE SIU, 2022
 
-- Answer Set Programming in Kidney Exchange Problem
+</details>
 
-- Using Unified Combinatorial Interaction Testing for MC/DC Coverage
-  - **Published** at <https://ieeexplore.ieee.org/abstract/document/9787934>
-
-- A Combinatorial Interaction Testing-Based Daily Build Process
-  - **Published** at <https://www.sciencedirect.com/science/article/abs/pii/S0164121222000875>
-- Unsupervised SSVEP Signal Classification
-  - **Published** at <https://ieeexplore.ieee.org/abstract/document/9864700>
-
-### School Projects
-
-- Encryption in Assembly
-- Client-Server-Drive-App
-- yumyum-social-network
-
-### Side Projects
-
-|     Status      |                                  Github Project                                   |                                       Description                                       |                                               Url                                               |
-| :-------------: | :-------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------: |
-| :green_square:  |                   [Tally](https://github.com/giraycoskun/tally)                   |                    A simple and minimalistic habit tracker IOS App.                     | [Download available via Altstore](https://github.com/giraycoskun/Tally/blob/main/Altstore.json) |
-| :green_square:  |               [myscripts](https://github.com/giraycoskun/myscripts)               |       A CLI to to run collection of useful scripts/commands for various purposes.       |                                                -                                                |
-| :yellow_square: |               [in-a-year](https://github.com/giraycoskun/in-a-year)               |                  A web app to visualize books, movie, music in a year.                  |                                                -                                                |
-|  :red_square:   |              [traktscout](https://github.com/giraycoskun/traktscout)              |           A web app to match trakt watchlists with RSS feed for new releases.           |                                                -                                                |
-| :green_square:  |                [F1 Board](https://github.com/giraycoskun/f1-board)                |                        A Formula 1 dashboard for game and stats.                        |              [https://f1board.giraycoskun.dev/](https://f1board.giraycoskun.dev/)               |
-| :green_square:  |                [AstroMap](https://github.com/giraycoskun/astromap)                |                  An astrology web app for natal chart and horoscopes.                   |                 [https://astro.giraycoskun.dev](https://astro.giraycoskun.dev)                  |
-| :green_square:  | [Home Server Landing Page](https://github.com/giraycoskun/server.giraycoskun.dev) |                       A landing page for my home server via React                       |               [https://server.giraycoskun.dev/](https://server.giraycoskun.dev/)                |
-| :green_square:  |   [Personal Portfolio Website](https://github.com/giraycoskun/giraycoskun.com)    |                     A personal portfolio website template via Astro                     |           [https://giraycoskun.com/](https://giraycoskun.github.io/giraycoskun.com/)            |
-|  :red_square:   |  [Flask Blogging Website](https://github.com/giraycoskun/flask-blogging-website)  |                    An opiniated blogging website template via Flask                     |                                                -                                                |
-
----
-
-<div style="text-align: right;">by giraycoskun | <a href="https://giraycoskun.dev/">giraycoskun.dev</a> | <a href="mailto:giraycoskun.dev@gmail.com">giraycoskun.dev@gmail.com</a></div>
+Outside software, I’m a CMAS three-star scuba diver and a hiker. I write about my projects and trips on [giraycoskun.com](https://giraycoskun.com/).

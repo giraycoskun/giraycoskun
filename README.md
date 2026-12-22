@@ -1,11 +1,11 @@
 ![Giray Coşkun · Software and DevOps](icons/profile-software-devops.svg)
 
 <p align="center">
-  <a href="https://giraycoskun.com/"><img src="icons/website.png" width="16" alt="">&nbsp;Website</a> &emsp;
-  <a href="https://vps.giraycoskun.dev/"><img src="icons/server.png" width="16" alt="">&nbsp;Server&nbsp;dashboard</a> &emsp;
-  <a href="https://www.linkedin.com/in/giraycoskun/"><img src="icons/linkedin-logo.png" width="16" alt="">&nbsp;LinkedIn</a> &emsp;
-  <a href="https://cv.giraycoskun.dev/cv.pdf"><img src="icons/pdf.png" width="16" alt="">&nbsp;CV</a> &emsp;
-  <a href="mailto:giraycoskun.dev@gmail.com"><img src="icons/gmail.png" width="16" alt="">&nbsp;Email</a>
+  <a href="https://giraycoskun.com/"><img src="icons/buttons/website.svg" height="36" alt="Website"></a>&nbsp;&nbsp;
+  <a href="https://vps.giraycoskun.dev/"><img src="icons/buttons/server-dashboard.svg" height="36" alt="Server dashboard"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/giraycoskun/"><img src="icons/buttons/linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="https://cv.giraycoskun.dev/cv.pdf"><img src="icons/buttons/cv.svg" height="36" alt="CV"></a>&nbsp;&nbsp;
+  <a href="mailto:giraycoskun.dev@gmail.com"><img src="icons/buttons/email.svg" height="36" alt="Email"></a>
 </p>
 
 I’m a **software engineer and scuba diver**. I work on backend systems and DevOps. A lot of my ideas start with a small annoyance and the thought, *“I could build something for that.”*

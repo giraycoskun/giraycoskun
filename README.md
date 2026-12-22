@@ -1,4 +1,4 @@
-![Giray Coşkun · Software and DevOps](icons/profile.svg)
+![Giray Coşkun · Software and DevOps](icons/profile-software-devops.svg)
 
 <p align="center">
   <a href="https://giraycoskun.com/"><img src="icons/website.png" width="16" alt="">&nbsp;Website</a> &emsp;
@@ -75,8 +75,26 @@ I’m a **software engineer and scuba diver**. I work on backend systems and Dev
 
 ## Away from the keyboard
 
-<img align="right" src="icons/diver.png" width="70" alt="">
-
-🤿 **CMAS three-star diver** · 🥾 [Hiking](https://giraycoskun.com/interests/) · [Trails](https://trails.giraycoskun.dev/profile/@giraycoskun/trails) · [Wikiloc](https://www.wikiloc.com/wikiloc/user.do?id=14661882)
-
-[<img src="icons/letterboxd.png" width="16" alt="">&nbsp;Letterboxd](https://letterboxd.com/giraycoskun/) · [<img src="icons/hardcover.png" width="16" alt="">&nbsp;Hardcover](https://hardcover.app/@giraycoskun)
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="icons/diving.svg" width="56" alt=""><br>
+      <strong>Scuba diving</strong><br>
+      CMAS three-star diver
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://giraycoskun.com/interests/"><img src="icons/hiking.svg" width="56" alt=""><br><strong>Hiking</strong></a><br>
+      <a href="https://trails.giraycoskun.dev/profile/@giraycoskun/trails">Trails</a> · <a href="https://www.wikiloc.com/wikiloc/user.do?id=14661882">Wikiloc</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://letterboxd.com/giraycoskun/"><img src="icons/letterboxd.png" width="56" alt="Letterboxd"><br><strong>Films</strong></a><br>
+      Logging what I watch
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://hardcover.app/@giraycoskun"><img src="icons/hardcover.png" width="56" alt="Hardcover"><br><strong>Books</strong></a><br>
+      Keeping my reading shelf
+    </td>
+  </tr>
+</table>

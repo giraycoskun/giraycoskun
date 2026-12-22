@@ -17,8 +17,8 @@ I’m a **software engineer and scuba diver**. I work on backend systems and Dev
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/giraycoskun/Tally"><img src="icons/projects/tally.png" width="56" alt=""><br><strong>Tally</strong></a><br>
-      iOS &amp; web habit tracker
+      <a href="https://github.com/giraycoskun/hubblarr"><img src="icons/projects/hubblarr.png" width="56" alt=""><br><strong>Hubblarr</strong></a><br>
+      iOS &amp; web media library
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://vps.giraycoskun.dev/"><img src="icons/projects/server-dashboard.svg" width="56" alt=""><br><strong>Server dashboard</strong></a><br>
@@ -34,7 +34,7 @@ I’m a **software engineer and scuba diver**. I work on backend systems and Dev
 
 | Project | What it does |
 | --- | --- |
-| [Hubblarr](https://github.com/giraycoskun/hubblarr) | **iOS · Web** — Manage media libraries and downloads. |
+| [Tally](https://github.com/giraycoskun/Tally) | **iOS · Web** — Offline habit tracker. |
 | [Swipeboxd](https://github.com/giraycoskun/swipeboxd) | **Web** — Pick something from your Letterboxd watchlist. |
 | [giraycoskun.com](https://github.com/giraycoskun/giraycoskun.com) | **Web** — Portfolio, engineering notes and travel photos. |
 | [F1 Board](https://github.com/giraycoskun/f1-board) | **Web** — Formula 1 standings, race dates and predictions. |

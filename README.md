@@ -6,7 +6,7 @@ I’m a software engineer and scuba diver. My favorite question is “Could I bu
 
 ## What I tinker with
 
-- 🗺️ **My home lab** got big enough that I lost track of which machine ran what. So I built a live map.
+- 🗺️ **Home lab:** A live map of my servers and services.
 - ⚙️ **Behind the scenes**, I build APIs and automate cloud deployments. At home, I run AI models on my own hardware.
 - 🎧 **I play with AI** to turn city walks into audio tours and match German stories to a reader’s level.
 - 🧩 **Give me a Sudoku** and I’ll end up teaching a computer the rules. That’s my favorite way to explain automated reasoning.

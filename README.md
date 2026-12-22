@@ -1,24 +1,19 @@
-# Hey, I’m Giray Coşkun 👋
+# Giray Coşkun
 
-I’m a software engineer and scuba diver. My favorite question is “Could I build a tool for that?”
+Software engineer · Backend systems, cloud infrastructure and applied AI
 
 🌐 Website: [giraycoskun.com](https://giraycoskun.com/) · 🖥️ Server: [vps.giraycoskun.dev](https://vps.giraycoskun.dev/)
 
-## What I tinker with
+## Work / Projects
 
-- 🗺️ **Home lab:** A live map of my servers and services.
-- ⚙️ **Behind the scenes**, I build APIs and automate cloud deployments. At home, I run AI models on my own hardware.
-- 🎧 **I play with AI** to turn city walks into audio tours and match German stories to a reader’s level.
-- 🧩 **Give me a Sudoku** and I’ll end up teaching a computer the rules. That’s my favorite way to explain automated reasoning.
+- 🛠️ **Side projects:** A home lab dashboard, a [habit tracker](https://github.com/giraycoskun/Tally) and [media tools](https://github.com/giraycoskun/Heybe).
+- 🎓 **Academic work:** Research on [software testing](https://doi.org/10.1109/ICSTW55395.2022.00023), neural networks and logic programming.
+- 💼 **Professional work:** Java services for e-commerce, cloud migrations and AWS deployments for NGO software.
 
-## 🧰 My tech stack
-
-![Python, Java, Go, TypeScript, Swift, React, Spring, Docker, AWS and Terraform](https://skillicons.dev/icons?i=python,java,go,typescript,swift,react,spring,docker,aws,terraform&perline=5)
+<img src="https://skillicons.dev/icons?i=python,java,go,typescript,swift,react,spring,docker,aws,terraform" width="360" alt="Python, Java, Go, TypeScript, Swift, React, Spring, Docker, AWS and Terraform">
 
 ## Away from the keyboard
 
-- 🤿 **Below sea level**, I’m a CMAS three-star scuba diver.
-- 🥾 **Above it**, I hike in the Alps and bring back [trail notes and photos](https://giraycoskun.com/interests/).
-- 🎬 **On the couch**, I keep track of [films on Letterboxd](https://letterboxd.com/giraycoskun/) and [books on Hardcover](https://hardcover.app/@giraycoskun).
+🤿 CMAS three-star diver · 🥾 [Hiking](https://giraycoskun.com/interests/) · 🎬 [Films](https://letterboxd.com/giraycoskun/) · 📚 [Books](https://hardcover.app/@giraycoskun)
 
-💼 [LinkedIn](https://www.linkedin.com/in/giraycoskun/) · 📄 [CV](https://cv.giraycoskun.dev/cv.pdf) · ✉️ [Say hello](mailto:giraycoskun.dev@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/giraycoskun/) · [CV](https://cv.giraycoskun.dev/cv.pdf) · [Email](mailto:giraycoskun.dev@gmail.com)

@@ -10,7 +10,11 @@
   <a href="mailto:giraycoskun.dev@gmail.com"><img src="icons/buttons/email.svg" height="36" alt="Email"></a>
 </p>
 
-I’m a **software engineer and scuba diver**. I work on backend systems and DevOps. A lot of my ideas start with a small annoyance and the thought, *“I could build something for that.”*
+<div align="left">
+
+I’m a **software engineer**. I work across the full stack: frontend, backend, data, AI, and deployment. A lot of my ideas start with a small annoyance and the thought, *“I could build something for that.”*
+
+</div>
 
 ## Work & projects
 

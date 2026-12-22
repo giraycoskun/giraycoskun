@@ -1,3 +1,5 @@
+<div align="center">
+
 ![Giray Coşkun · Software and DevOps](icons/profile-software-devops.svg)
 
 <p align="center">
@@ -99,3 +101,5 @@ I’m a **software engineer and scuba diver**. I work on backend systems and Dev
     </td>
   </tr>
 </table>
+
+</div>

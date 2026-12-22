@@ -1,6 +1,6 @@
 # Giray Coşkun
 
-Software engineer · Backend systems, cloud infrastructure and applied AI
+I’m a software engineer and scuba diver. I work on backend systems and DevOps. A lot of my ideas start with a small annoyance and the thought, “I could build something for that.”
 
 🌐 Website: [giraycoskun.com](https://giraycoskun.com/) · 🖥️ Server: [vps.giraycoskun.dev](https://vps.giraycoskun.dev/)
 

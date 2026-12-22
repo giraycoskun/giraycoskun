@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
-  <title id="title">Giray Coşkun · Backend &amp; DevOps</title>
+  <title id="title">Giray Coşkun · Software &amp; DevOps</title>
   <defs>
     <radialGradient id="sky" cx="74%" cy="70%" r="68%" gradientTransform="translate(0 -.7) scale(1 2)">
       <stop stop-color="#ffb880"/><stop offset=".25" stop-color="#616ea4"/><stop offset=".55" stop-color="#20416c"/><stop offset="1" stop-color="#0b1e38"/>
@@ -43,6 +43,6 @@
     <path stroke="#0a223e" stroke-width="3" d="M764 240l44 21m-43 7h41"/>
     <rect width="1200" height="300" fill="url(#shade)"/>
     <text x="60" y="152" font-family="Arial, sans-serif" font-size="82" font-weight="700" letter-spacing="-3" fill="#fff">Giray Coşkun</text>
-    <text x="65" y="212" font-family="monospace" font-size="25" letter-spacing="3" fill="#83e9df">BACKEND &amp; DEVOPS</text>
+    <text x="65" y="212" font-family="monospace" font-size="25" letter-spacing="3" fill="#83e9df">SOFTWARE &amp; DEVOPS</text>
   </g>
 </svg>

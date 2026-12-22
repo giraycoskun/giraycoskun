@@ -1,4 +1,4 @@
-![Giray Coşkun · Backend and DevOps](icons/profile.svg)
+![Giray Coşkun · Software and DevOps](icons/profile.svg)
 
 <p align="center">
   <a href="https://giraycoskun.com/"><img src="icons/website.png" width="16" alt="">&nbsp;Website</a> &emsp;

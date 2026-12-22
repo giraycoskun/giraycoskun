@@ -71,8 +71,7 @@ I’m a **software engineer and scuba diver**. I work on backend systems and Dev
 | Category | Tools |
 | :--- | :--- |
 | Languages | <img src="https://skillicons.dev/icons?i=python,java,go,typescript,swift" height="26" alt="Python, Java, Go, TypeScript, Swift"> |
-| Python &amp; Go frameworks | <img src="https://skillicons.dev/icons?i=fastapi,flask,gin,fiber" height="26" alt="FastAPI, Flask, Gin, Fiber"> |
-| Web &amp; Java frameworks | <img src="https://skillicons.dev/icons?i=react,spring" height="26" alt="React, Spring"> |
+| Frameworks | <img src="https://skillicons.dev/icons?i=fastapi,flask,gin,fiber,react,spring" height="26" alt="FastAPI, Flask, Gin, Fiber, React, Spring"> |
 | DevOps &amp; cloud | <img src="https://skillicons.dev/icons?i=linux,docker,aws,terraform" height="26" alt="Linux, Docker, AWS, Terraform"> |
 
 ## Away from the keyboard

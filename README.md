@@ -2,7 +2,7 @@
 
 I’m a software engineer and scuba diver. I work on backend systems and DevOps. A lot of my ideas start with a small annoyance and the thought, “I could build something for that.”
 
-🌐 [Website](https://giraycoskun.com/) · 🖥️ [Server dashboard](https://vps.giraycoskun.dev/) · [LinkedIn](https://www.linkedin.com/in/giraycoskun/) · [CV](https://cv.giraycoskun.dev/cv.pdf) · [Email](mailto:giraycoskun.dev@gmail.com)
+[<img src="icons/website.png" width="16" alt=""> Website](https://giraycoskun.com/) · [<img src="icons/server.png" width="16" alt=""> Server dashboard](https://vps.giraycoskun.dev/) · [<img src="icons/linkedin-logo.png" width="16" alt=""> LinkedIn](https://www.linkedin.com/in/giraycoskun/) · [<img src="icons/pdf.png" width="16" alt=""> CV](https://cv.giraycoskun.dev/cv.pdf) · [<img src="icons/gmail.png" width="16" alt=""> Email](mailto:giraycoskun.dev@gmail.com)
 
 ## Work / Projects
 

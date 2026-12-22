@@ -17,32 +17,34 @@ I’m a **software engineer and scuba diver**. I work on backend systems and Dev
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/giraycoskun/hubblarr"><img src="icons/projects/hubblarr.png" width="56" alt=""><br><strong>Hubblarr</strong></a><br>
-      Media library manager
-    </td>
-    <td align="center" valign="top" width="33%">
       <a href="https://github.com/giraycoskun/Tally"><img src="icons/projects/tally.png" width="56" alt=""><br><strong>Tally</strong></a><br>
-      Offline habit tracker
+      iOS &amp; web habit tracker
     </td>
     <td align="center" valign="top" width="33%">
-      <a href="https://github.com/giraycoskun/Heybe"><img src="icons/projects/heybe.png" width="56" alt=""><br><strong>Heybe</strong></a><br>
-      File and media CLI
+      <a href="https://vps.giraycoskun.dev/"><img src="icons/projects/server-dashboard.svg" width="56" alt=""><br><strong>Server dashboard</strong></a><br>
+      Live map of my home lab · <a href="https://github.com/giraycoskun/server.giraycoskun.dev">Code</a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="icons/projects/cicerone.svg" width="56" alt=""><br>
+      <strong>Cicerone</strong><br>
+      Local AI audio guides
     </td>
   </tr>
 </table>
 
 | Project | What it does |
 | --- | --- |
-| [Server dashboard](https://github.com/giraycoskun/server.giraycoskun.dev) | Maps home lab services to the machines running them. |
-| [Lighthouse](https://github.com/giraycoskun/lighthouse) | Monitors self-hosted apps from inside and outside the network. |
-| [Webhook Server](https://github.com/giraycoskun/webhook-server) | Triggers deployments from verified GitHub webhooks. |
-| [giraycoskun.com](https://github.com/giraycoskun/giraycoskun.com) | My portfolio, engineering notes and travel photos. |
-| [Swipeboxd](https://github.com/giraycoskun/swipeboxd) | A fork of Messer Swipe for picking films with friends. |
-| [FanZone26](https://github.com/giraycoskun/fanzone26) | Runs private World Cup prediction games. |
-| [F1 Board](https://github.com/giraycoskun/f1-board) | Shows Formula 1 standings, race dates and predictions. |
-| [In a Year](https://github.com/giraycoskun/in-a-year) | Summarizes a year of watching and reading with Trakt and Hardcover. |
-| [Automated Reasoning](https://github.com/giraycoskun/automated-reasoning) | Solves constraint problems in parallel. |
-| [My Scripts](https://github.com/giraycoskun/myscripts) | Python utilities for video downloads and other tasks. |
+| [Hubblarr](https://github.com/giraycoskun/hubblarr) | **iOS · Web** — Manage media libraries and downloads. |
+| [Swipeboxd](https://github.com/giraycoskun/swipeboxd) | **Web** — Pick something from your Letterboxd watchlist. |
+| [giraycoskun.com](https://github.com/giraycoskun/giraycoskun.com) | **Web** — Portfolio, engineering notes and travel photos. |
+| [F1 Board](https://github.com/giraycoskun/f1-board) | **Web** — Formula 1 standings, race dates and predictions. |
+| [In a Year](https://github.com/giraycoskun/in-a-year) | **Web** — Yearly watching and reading recap. |
+| [FanZone26](https://github.com/giraycoskun/fanzone26) | **Web** — Private World Cup prediction games. |
+| [Webhook Server](https://github.com/giraycoskun/webhook-server) | **DevOps** — Run deployment scripts from GitHub webhooks. |
+| [Lighthouse](https://github.com/giraycoskun/lighthouse) | **Homelab** — Monitor self-hosted apps inside and outside the network. |
+| [Automated Reasoning](https://github.com/giraycoskun/automated-reasoning) | **AI** — Solve constraint problems in parallel. |
+| [Heybe](https://github.com/giraycoskun/Heybe) | **CLI** — File and media automation. |
+| [My Scripts](https://github.com/giraycoskun/myscripts) | **CLI** — Python utilities for video downloads and other tasks. |
 
 ### 🎓 Academic work
 

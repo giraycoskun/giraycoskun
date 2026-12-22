@@ -10,7 +10,11 @@ I’m a software engineer and scuba diver. I work on backend systems and DevOps.
 - 🎓 **Academic work:** Research on [software testing](https://doi.org/10.1109/ICSTW55395.2022.00023), neural networks and logic programming.
 - 💼 **Professional work:** Java services for e-commerce, cloud migrations and AWS deployments for NGO software.
 
-<img src="https://skillicons.dev/icons?i=python,java,go,typescript,swift,react,spring,docker,aws,terraform" width="360" alt="Python, Java, Go, TypeScript, Swift, React, Spring, Docker, AWS and Terraform">
+| Tech stack | Tools |
+| --- | --- |
+| Languages | <img src="https://skillicons.dev/icons?i=python,java,go,typescript,swift" height="28" alt="Python, Java, Go, TypeScript, Swift"> |
+| Frameworks & libraries | <img src="https://skillicons.dev/icons?i=react,spring" height="28" alt="React, Spring"> |
+| DevOps & cloud | <img src="https://skillicons.dev/icons?i=linux,docker,aws,terraform" height="28" alt="Linux, Docker, AWS, Terraform"> |
 
 ## Away from the keyboard
 

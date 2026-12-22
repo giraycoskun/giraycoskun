@@ -1,13 +1,17 @@
 # Hey, I’m Giray Coşkun 👋
 
-I’m a software engineer and scuba diver. A lot of my ideas start with a small annoyance and the thought, “I could build something for that.”
+I’m a software engineer and scuba diver. My favorite question is “Could I build a tool for that?”
 
 ## What I tinker with
 
 - 🗺️ **My [home lab](https://vps.giraycoskun.dev/)** got big enough that I lost track of which machine ran what. So I built a live map.
-- ⚙️ **Backend systems and cloud infrastructure** are my playground. I build APIs, automate deployments, and run AI models on my own hardware.
-- 🎧 **AI and storytelling** meet in an audio guide I built for museum visits and city walks. I’ve also explored how to tailor short stories to someone learning German.
-- 🧩 **Logic puzzles** make me curious about how computers reason. Give me a Sudoku and I’ll want to write a solver.
+- ⚙️ **Behind the scenes**, I build APIs and automate cloud deployments. At home, I run AI models on my own hardware.
+- 🎧 **I play with AI** to turn city walks into audio tours and match German stories to a reader’s level.
+- 🧩 **Give me a Sudoku** and I’ll end up teaching a computer the rules. That’s my favorite way to explain automated reasoning.
+
+## 🧰 My tech stack
+
+![Python, Java, Go, TypeScript, Swift, React, Spring, Docker, AWS and Terraform](https://skillicons.dev/icons?i=python,java,go,typescript,swift,react,spring,docker,aws,terraform&perline=5)
 
 ## Away from the keyboard
 

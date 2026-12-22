@@ -36,15 +36,15 @@ I’m a **software engineer and scuba diver**. I work on backend systems and Dev
 | --- | --- |
 | [Tally](https://github.com/giraycoskun/Tally) | **iOS · Web** — Offline habit tracker. |
 | [Swipeboxd](https://github.com/giraycoskun/swipeboxd) | **Web** — Pick something from your Letterboxd watchlist. |
+| [Chronicle](https://chronicle.vps.giraycoskun.dev/) | **Web** — Books, films and TV in one journal. |
+| [AstroMap](https://astro.giraycoskun.dev/) | **Web · AI** — Birth charts with AI interpretations. |
+| [kanser.online](https://www.kanser.online/) | **Web** — Cancer information site in Turkish. |
 | [giraycoskun.com](https://github.com/giraycoskun/giraycoskun.com) | **Web** — Portfolio, engineering notes and travel photos. |
 | [F1 Board](https://github.com/giraycoskun/f1-board) | **Web** — Formula 1 standings, race dates and predictions. |
-| [In a Year](https://github.com/giraycoskun/in-a-year) | **Web** — Yearly watching and reading recap. |
 | [FanZone26](https://github.com/giraycoskun/fanzone26) | **Web** — Private World Cup prediction games. |
 | [Webhook Server](https://github.com/giraycoskun/webhook-server) | **DevOps** — Run deployment scripts from GitHub webhooks. |
-| [Lighthouse](https://github.com/giraycoskun/lighthouse) | **Homelab** — Monitor self-hosted apps inside and outside the network. |
 | [Automated Reasoning](https://github.com/giraycoskun/automated-reasoning) | **AI** — Solve constraint problems in parallel. |
 | [Heybe](https://github.com/giraycoskun/Heybe) | **CLI** — File and media automation. |
-| [My Scripts](https://github.com/giraycoskun/myscripts) | **CLI** — Python utilities for video downloads and other tasks. |
 
 ### 🎓 Academic work
 

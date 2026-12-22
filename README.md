@@ -1,60 +1,109 @@
-# Giray Coskun
+<div align="center">
 
-**Software engineer in Munich · Backend systems, applied AI and cloud infrastructure**
+![Giray Coşkun · Software and DevOps](icons/profile-software-devops.svg)
 
-[Portfolio](https://giraycoskun.com/) · [Home lab](https://vps.giraycoskun.dev/) · [CV](https://cv.giraycoskun.dev/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/giraycoskun/) · [Email](mailto:giraycoskun.dev@gmail.com)
+<p align="center">
+  <a href="https://giraycoskun.com/"><img src="icons/buttons/website.svg" height="36" alt="Website"></a>&nbsp;&nbsp;
+  <a href="https://vps.giraycoskun.dev/"><img src="icons/buttons/server-dashboard.svg" height="36" alt="Server dashboard"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/giraycoskun/"><img src="icons/buttons/linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;&nbsp;
+  <a href="https://cv.giraycoskun.dev/cv.pdf"><img src="icons/buttons/cv.svg" height="36" alt="CV"></a>&nbsp;&nbsp;
+  <a href="mailto:giraycoskun.dev@gmail.com"><img src="icons/buttons/email.svg" height="36" alt="Email"></a>
+</p>
 
-I build tools for problems I run into at home and at work. When I lose track of which machine runs a service, I can find it on a map I built. When I need to manage a download away from my desk, I use an app I wrote for my phone.
+<div align="left">
 
-## Featured projects
+I’m a **software engineer**. I work across the full stack: frontend, backend, data, AI, and deployment. A lot of my ideas start with a small annoyance and the thought, *“I could build something for that.”*
 
-| | Project | How it works |
-| :---: | :--- | :--- |
-| [<img src="icons/projects/hubblarr.png" width="48" alt="Hubblarr">](https://github.com/giraycoskun/hubblarr) | **[Hubblarr](https://github.com/giraycoskun/hubblarr)** | I manage media libraries and download queues from an iPhone or browser. A shared gateway keeps service credentials off both clients and gives each household member access to specific services. |
-| [<img src="icons/projects/tally.png" width="48" alt="Tally">](https://github.com/giraycoskun/Tally) | **[Tally](https://github.com/giraycoskun/Tally)** | A habit tracker that works offline. The SwiftUI app and React web app share a data model and JSON export format, so I can move my history between devices. |
-| [<img src="icons/projects/heybe.png" width="48" alt="Heybe">](https://github.com/giraycoskun/Heybe) | **[Heybe](https://github.com/giraycoskun/Heybe)** | A Python CLI for file inspection, media processing and scheduled jobs. Dry runs let me check a batch before it starts, and JSON output makes it easy to build scripts around it. [Quick start](https://giraycoskun.github.io/Heybe/getting-started/) |
+</div>
 
-**Recently updated repositories**
+## Work & projects
 
-<!-- recent-projects:start -->
+### 🛠️ Side projects
 
-[giraycoskun.com](https://github.com/giraycoskun/giraycoskun.com) · [Tally](https://github.com/giraycoskun/Tally) · [hubblarr](https://github.com/giraycoskun/hubblarr) · [server.giraycoskun.dev](https://github.com/giraycoskun/server.giraycoskun.dev) · [Heybe](https://github.com/giraycoskun/Heybe)
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://github.com/giraycoskun/hubblarr"><img src="icons/projects/hubblarr.png" width="56" alt=""><br><strong>Hubblarr</strong></a><br>
+      iOS &amp; web media library
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://vps.giraycoskun.dev/"><img src="icons/projects/server-dashboard.svg" width="56" alt=""><br><strong>Server dashboard</strong></a><br>
+      Live map of my home lab · <a href="https://github.com/giraycoskun/server.giraycoskun.dev">Code</a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="icons/projects/cicerone.svg" width="56" alt=""><br>
+      <strong>Cicerone</strong><br>
+      Local AI audio guides
+    </td>
+  </tr>
+</table>
 
-<!-- recent-projects:end -->
+| Project | What it does |
+| --- | --- |
+| [Tally](https://github.com/giraycoskun/Tally) | **iOS · Web** — Offline habit tracker. |
+| [Swipeboxd](https://github.com/giraycoskun/swipeboxd) | **Web** — Pick something from your Letterboxd watchlist. |
+| [Chronicle](https://chronicle.vps.giraycoskun.dev/) | **Web** — Books, films and TV in one journal. |
+| [AstroMap](https://astro.giraycoskun.dev/) | **Web · AI** — Birth charts with AI interpretations. |
+| [kanser.online](https://www.kanser.online/) | **Web** — Cancer information site in Turkish. |
+| [giraycoskun.com](https://github.com/giraycoskun/giraycoskun.com) | **Web** — Portfolio, engineering notes and travel photos. |
+| [F1 Board](https://github.com/giraycoskun/f1-board) | **Web** — Formula 1 standings, race dates and predictions. |
+| [FanZone26](https://github.com/giraycoskun/fanzone26) | **Web** — Private World Cup prediction games. |
+| [Webhook Server](https://github.com/giraycoskun/webhook-server) | **DevOps** — Run deployment scripts from GitHub webhooks. |
+| [Automated Reasoning](https://github.com/giraycoskun/automated-reasoning) | **AI** — Solve constraint problems in parallel. |
+| [Heybe](https://github.com/giraycoskun/Heybe) | **CLI** — File and media automation. |
 
-## Inside my home lab
+### 🎓 Academic work
 
-The [live dashboard](https://vps.giraycoskun.dev/) maps services to the machines that run them. I built the [TypeScript dashboard](https://github.com/giraycoskun/server.giraycoskun.dev) so I could move a service, change its links and update open tabs without rebuilding the site.
+| Publication or role | Focus |
+| --- | --- |
+| [Software testing](https://doi.org/10.1109/ICSTW55395.2022.00023) | Generating test cases for decision coverage. |
+| [CIT-daily](https://doi.org/10.1016/j.jss.2022.111353) | Testing combinations of software settings in daily builds. |
+| [Brain-computer interfaces](https://doi.org/10.1109/SIU55565.2022.9864700) | Adapting neural networks for brain-controlled spelling. |
+| Cognitive Robotics Lab | Automated reasoning with Answer Set Programming. |
+| Learning assistant | Supported introductory Python and C++ courses at Sabancı University. |
 
-- **Deployments** · [Webhook Server](https://github.com/giraycoskun/webhook-server) checks GitHub signatures and runs deployment scripts in the background. A per-project lock keeps two releases from running at once.
-- **Monitoring** · [Lighthouse](https://github.com/giraycoskun/lighthouse) checks Docker and systemd applications from internal and external addresses. A Go API stores application details in SQLite and reports reachability to a React dashboard.
-- **Local AI** · I run language models with Ollama and use Open WebUI to interact with them.
+### 💼 Professional work
 
-## Applied AI and automated reasoning
+| Organization | What I worked on |
+| --- | --- |
+| RedRose Technology | Managed AWS deployments for software used by 200+ NGOs. |
+| Skyloop | Provisioned cloud infrastructure with Terraform for client migrations. |
+| Migros E-commerce | Built backend services with Java and Spring. |
+| Havelsan | Evaluated machine learning methods for image recognition. |
+| Spiky AI | Assisted with research on sentiment analysis. |
 
-I’ve worked with AI agents and retrieval-augmented generation (RAG) in university and independent projects. I built a tool that generates audio guides for museum visits and city walks. For **Fable**, I designed a German reading experience that pairs stories with comprehension questions and checks whether the text matches the learner’s level.
+## Tech stack
 
-I also built an [Automated Reasoning API](https://github.com/giraycoskun/automated-reasoning) for constraint problems such as Sudoku. A FastAPI gateway queues jobs in RabbitMQ, Python workers run solvers in parallel, and clients subscribe to progress updates through server-sent events. [Documentation](https://giraycoskun.github.io/automated-reasoning/)
-
-## Industry and research
-
-At **RedRose Technology**, I managed AWS deployments for ERP software used by 200+ NGOs. At **Skyloop**, I provisioned infrastructure for client migrations with Terraform. At **Migros E-commerce**, I built backend services in Java and Spring. That mix of client work and production engineering is what draws me to **forward deployed engineering**.
-
-At Sabancı University, I studied computer science and engineering, double-majored in economics and minored in mathematics. In the Cognitive Robotics Lab, I worked with Answer Set Programming. My graduate coursework at the Technical University of Munich included deep learning, knowledge representation and logic.
-
-<details>
-<summary><strong>Selected publications</strong> · Software testing and neural networks</summary>
-
-- [Using Unified Combinatorial Interaction Testing for MC/DC Coverage](https://doi.org/10.1109/ICSTW55395.2022.00023) · IEEE ICST Workshops, 2022 · First author
-- [CIT-daily: A Combinatorial Interaction Testing-Based Daily Build Process](https://doi.org/10.1016/j.jss.2022.111353) · Journal of Systems and Software, 2022
-- [Unsupervised Adaptation of DNN for Brain-Computer Interface Spellers](https://doi.org/10.1109/SIU55565.2022.9864700) · IEEE SIU, 2022
-
-</details>
+| Category | Tools |
+| :--- | :--- |
+| Languages | <img src="https://skillicons.dev/icons?i=python,java,go,typescript,swift" height="26" alt="Python, Java, Go, TypeScript, Swift"> |
+| Frameworks | <img src="https://skillicons.dev/icons?i=fastapi,flask,gin,fiber,react,spring" height="26" alt="FastAPI, Flask, Gin, Fiber, React, Spring"> |
+| DevOps &amp; cloud | <img src="https://skillicons.dev/icons?i=linux,docker,aws,terraform" height="26" alt="Linux, Docker, AWS, Terraform"> |
 
 ## Away from the keyboard
 
-<img align="right" src="icons/diver.png" width="76" alt="Scuba diver">
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="icons/diving.svg" width="56" alt=""><br>
+      <strong>Scuba diving</strong><br>
+      CMAS three-star diver
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://giraycoskun.com/interests/"><img src="icons/hiking.svg" width="56" alt=""><br><strong>Hiking</strong></a><br>
+      <a href="https://trails.giraycoskun.dev/profile/@giraycoskun/trails">Trails</a> · <a href="https://www.wikiloc.com/wikiloc/user.do?id=14661882">Wikiloc</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://letterboxd.com/giraycoskun/"><img src="icons/letterboxd.png" width="56" alt="Letterboxd"><br><strong>Films</strong></a><br>
+      Logging what I watch
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://hardcover.app/@giraycoskun"><img src="icons/hardcover.png" width="56" alt="Hardcover"><br><strong>Books</strong></a><br>
+      Keeping my reading shelf
+    </td>
+  </tr>
+</table>
 
-I’m a CMAS three-star scuba diver. On dry land, I hike in the Bavarian Alps and keep [trail notes and photos](https://giraycoskun.com/interests/). One of those hikes took me along the Schellschlicht ridge, with 1,339 metres of climbing over 15.5 km.
-
-I log the films I watch on [Letterboxd](https://letterboxd.com/giraycoskun/) and keep my bookshelf on [Hardcover](https://hardcover.app/@giraycoskun).
+</div>

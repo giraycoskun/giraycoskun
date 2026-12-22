@@ -18,7 +18,7 @@ I build tools for problems I run into at home and at work. When I lose track of 
 
 <!-- recent-projects:start -->
 
-[server.giraycoskun.dev](https://github.com/giraycoskun/server.giraycoskun.dev) · [giraycoskun.com](https://github.com/giraycoskun/giraycoskun.com) · [hubblarr](https://github.com/giraycoskun/hubblarr) · [Tally](https://github.com/giraycoskun/Tally) · [Heybe](https://github.com/giraycoskun/Heybe)
+[giraycoskun.com](https://github.com/giraycoskun/giraycoskun.com) · [Tally](https://github.com/giraycoskun/Tally) · [hubblarr](https://github.com/giraycoskun/hubblarr) · [server.giraycoskun.dev](https://github.com/giraycoskun/server.giraycoskun.dev) · [Heybe](https://github.com/giraycoskun/Heybe)
 
 <!-- recent-projects:end -->
 

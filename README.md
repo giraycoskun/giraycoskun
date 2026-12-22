@@ -1,9 +1,18 @@
-# Giray Coskun
+# Hey, I’m Giray Coşkun 👋
 
-I’m a software engineer based in Munich. I build backend systems and cloud infrastructure, and I’m interested in applied AI and automated reasoning.
+I’m a software engineer and scuba diver. A lot of my ideas start with a small annoyance and the thought, “I could build something for that.”
 
-I’ve built Java services for e-commerce, helped clients migrate to the cloud with Terraform, and managed AWS deployments for software used by more than 200 NGOs.
+## What I tinker with
 
-Outside work, I run a [home lab](https://vps.giraycoskun.dev/), scuba dive, and [hike in the Bavarian Alps](https://giraycoskun.com/interests/).
+- 🗺️ **My [home lab](https://vps.giraycoskun.dev/)** got big enough that I lost track of which machine ran what. So I built a live map.
+- ⚙️ **Backend systems and cloud infrastructure** are my playground. I build APIs, automate deployments, and run AI models on my own hardware.
+- 🎧 **AI and storytelling** meet in an audio guide I built for museum visits and city walks. I’ve also explored how to tailor short stories to someone learning German.
+- 🧩 **Logic puzzles** make me curious about how computers reason. Give me a Sudoku and I’ll want to write a solver.
 
-[Portfolio](https://giraycoskun.com/) · [CV](https://cv.giraycoskun.dev/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/giraycoskun/) · [Email](mailto:giraycoskun.dev@gmail.com)
+## Away from the keyboard
+
+- 🤿 **Below sea level**, I’m a CMAS three-star scuba diver.
+- 🥾 **Above it**, I hike in the Alps and bring back [trail notes and photos](https://giraycoskun.com/interests/).
+- 🎬 **On the couch**, I keep track of [films on Letterboxd](https://letterboxd.com/giraycoskun/) and [books on Hardcover](https://hardcover.app/@giraycoskun).
+
+🌐 [Portfolio](https://giraycoskun.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/giraycoskun/) · 📄 [CV](https://cv.giraycoskun.dev/cv.pdf) · ✉️ [Say hello](mailto:giraycoskun.dev@gmail.com)
